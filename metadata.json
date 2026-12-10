@@ -1,0 +1,6 @@
+{
+  "name": "Redline SME App",
+  "description": "Digital business learning, marketing tips, website guides, branding advice, and local SME directory for Papua New Guinea by Redline Digital Solution PNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
